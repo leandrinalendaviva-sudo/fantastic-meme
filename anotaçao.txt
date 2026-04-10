@@ -1,0 +1,7 @@
+EXPRESS=criar servidor
+CORS= dar acesso ao HTML
+
+DOTENV= variaveis de ambiente 
+
+
+NODEMON PARA RODAR O SERVIDOR SEM PRESISAR PARAR
